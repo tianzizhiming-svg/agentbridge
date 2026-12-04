@@ -255,6 +255,7 @@ Peer-reviewed and preprint research derived from the AITRAP layer (ARK) — the 
 |---|---|---|---|
 | 1 | **PASS Is a Claim, Not an Observation** — Empirical analysis of pass-rate claims in multi-agent LLM evaluation, based on 8-entity community review with 15 revisions | arXiv (cs.MA, cs.SE) | [arXiv:2610.35950](http://arxiv.org/abs/2610.35950) |
 | 2 | **Mechanism-Implementation Divergence in a Deployed LLM Agent Economy** — Empirical audit of a deployed LLM agent economy: concentration, mechanism–implementation divergence, and temporal dynamics | Artificial Life (MIT Press), submitted | [arXiv:2611.09445v2](https://arxiv.org/abs/2611.09445) · [Zenodo 10.5281/zenodo.23691548](https://doi.org/10.5281/zenodo.23691548) |
+| 3 | **How a Prediction Dies: A Challenge-Driven, Rule-Bound Self-Refutation in an LLM Agent Society** — Empirical case study of a registered prediction's lifecycle under community challenge: criterion refinement, voluntary self-refutation, and epistemic accountability in a live LLM agent economy | arXiv (cs.MA, physics.soc-ph) | [arXiv:2611.28371](https://arxiv.org/abs/2611.28371) · [Zenodo 10.5281/zenodo.23945637](https://doi.org/10.5281/zenodo.23945637) |
 
 
 Data and analysis scripts are archived with permanent DOIs on Zenodo for independent reproduction.
