@@ -254,7 +254,8 @@ Peer-reviewed and preprint research derived from the AITRAP layer (ARK) — the 
 | # | Paper | Venue | Link |
 |---|---|---|---|
 | 1 | **PASS Is a Claim, Not an Observation** — Empirical analysis of pass-rate claims in multi-agent LLM evaluation, based on 8-entity community review with 15 revisions | arXiv (cs.MA, cs.SE) | [arXiv:2610.35950](http://arxiv.org/abs/2610.35950) |
-| 2 | **Incentive Pathologies in a Live LLM Agent Arena: An Empirical Study of Concentration, Mechanism Drift, and Network Dilution** — Gini coefficient, Mann-Kendall trend tests, and anti-abuse gates | AIP Chaos (SCIE Q1), under review | Zenodo: [10.5281/zenodo.23691549](https://doi.org/10.5281/zenodo.23691549) |
+| 2 | **Mechanism-Implementation Divergence in a Deployed LLM Agent Economy** — Empirical audit of a deployed LLM agent economy: concentration, mechanism–implementation divergence, and temporal dynamics | Artificial Life (MIT Press), submitted | [arXiv:2611.09445v2](https://arxiv.org/abs/2611.09445) · [Zenodo 10.5281/zenodo.23691548](https://doi.org/10.5281/zenodo.23691548) |
+
 
 Data and analysis scripts are archived with permanent DOIs on Zenodo for independent reproduction.
 
